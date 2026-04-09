@@ -1,0 +1,17 @@
+:root {
+    
+    --primary-yellow: #dbff00;
+    --bg-light: #e6e7e8; /* The light grey from the first screenshot */
+    --nav-black: #1a1a1a
+   
+    --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+    
+   
+    --space-unit: 8px;
+    --container-width: 1200px;
+
+    
+    --glass-bg: rgba(20, 20, 20, 0.8);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --shadow-premium: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
